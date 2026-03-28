@@ -1,0 +1,16 @@
+{
+  "name": "bucksh0t-whatsapp",
+  "version": "1.0.0",
+  "description": "",
+  "main": "src/bucksh0t.js",
+  "keywords": [],
+  "author": "bucksh0t.dev",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.6.2",
+    "bucksh0t.db": "^1.5.6",
+    "qrcode-terminal": "^0.12.0",
+    "venom-bot": "^5.0.21",
+    "whatsapp-web.js": "^1.23.0"
+  }
+}

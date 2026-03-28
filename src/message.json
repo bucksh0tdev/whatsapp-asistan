@@ -1,0 +1,106 @@
+[
+    {
+        "question": ["selam", "merhaba", "sa", "Naber", "kolay gelsin", "bu ürünü alağımda", "Selam", "selamlar", "slm"],
+        "answer": ["Merhabalar, Size Nasıl Yardımcı Olabilirim?", "Merhabalar efendim"]
+    },
+    {
+        "question": ["siparişim gelmedi","siparişimi başlatır mısınız", "teslim eder misiniz"],
+        "answer": ["Merhabalar, Siparişinizi Listeye Aldım Lütfen Sabırla Bekleyiniz", "Merhabalar, Sabırla Bekleyiniz Lütfen."]
+    },
+    {
+        "question": ["Ürünleriniz neler?", "Hangi yazılım ürünleri var?", "Sosyal medya ürünleri neler?", "Ürün katalogunuz nedir?"],
+        "answer": ["Firmamız yazılım ve sosyal medya ürünleri sunmaktadır. Detaylı ürün katalogumuza web sitemizden göz atabilirsiniz."]
+    },
+    {
+        "question": ["Yeni ürünleriniz var mı?", "Son çıkan yazılımlar neler?", "Güncel sosyal medya ürünleri"],
+        "answer": ["Evet, sürekli olarak yeni ürünler ekliyoruz. En son çıkan yazılım ve sosyal medya ürünlerimizi web sitemizden takip edebilirsiniz."]
+    },
+    {
+        "question": ["Ürünlerinizde indirim var mı?", "Kampanyalarınız neler?", "Fiyat avantajlarınız nedir?"],
+        "answer": ["Belirli dönemlerde indirimler ve kampanyalar sunuyoruz. En güncel fiyat avantajlarını ve kampanyaları öğrenmek için web sitemizi ziyaret edebilirsiniz."]
+    },
+    {
+        "question": ["Nasıl sipariş verebilirim?", "Sipariş süreci nasıl işler?", "Ürün satın alma adımları"],
+        "answer": ["Sipariş vermek için web sitemizdeki ürün sayfasını ziyaret edebilir ve sepetinize ekleyerek alışverişinizi tamamlayabilirsiniz."]
+    },
+    {
+        "question": ["Ödeme seçenekleriniz neler?", "Hangi kartları kabul ediyorsunuz?", "Taksit imkanlarınız"],
+        "answer": ["Kredi kartı ve banka kartı gibi çeşitli ödeme seçeneklerimiz bulunmaktadır. Taksit imkanları ürünlere ve kampanyalara göre değişiklik gösterebilir."]
+    },
+    {
+        "question": ["Müşteri hizmetlerine nasıl ulaşabilirim?", "Sorularımı nereye iletebilirim?", "Destek ekibiniz nasıl yardımcı olabilir?"],
+        "answer": ["Müşteri hizmetlerimize web sitemizdeki iletişim formu aracılığıyla veya canlı destek hattımızdan ulaşabilirsiniz. Sorularınızı memnuniyetle yanıtlayacağız."]
+    },
+    {
+        "question": ["Ürün iade süreci nasıl işler?", "İade koşullarınız neler?", "Hatalı ürün durumunda ne yapmalıyım?"],
+        "answer": ["Ürün iade süreci ve koşullarımız hakkında detaylı bilgiyi web sitemizdeki 'İade Politikası' bölümünde bulabilirsiniz. Hatalı ürün durumunda müşteri hizmetlerimizle iletişime geçmenizi öneririz."]
+    },
+    {
+        "question": ["Yazılım güncellemeleri nasıl yapılır?", "Ürün lisansımı nasıl yenileyebilirim?", "Sosyal medya hesaplarımı nasıl yönetebilirim?"],
+        "answer": ["Yazılım güncellemeleri ve lisans yenileme işlemleri için web sitemizdeki kullanım kılavuzlarına başvurabilirsiniz. Sosyal medya hesap yönetimi konusunda destek ekibimiz size yardımcı olacaktır."]
+    },
+    {
+        "question": ["Fatura bilgilerimi nasıl güncellerim?", "Ödeme detaylarımı nasıl kontrol edebilirim?", "Müşteri hesap yönetimi"],
+        "answer": ["Fatura bilgilerinizi ve ödeme detaylarınızı müşteri hesap panelinizden güncelleyebilir ve kontrol edebilirsiniz."]
+    },
+    {
+        "question": ["Gizlilik politikanız nedir?", "Kişisel verileri nasıl koruyorsunuz?", "Güvenlik önlemleriniz"],
+        "answer": ["Gizlilik politikamız hakkında detaylı bilgiyi web sitemizdeki 'Gizlilik Politikası' bölümünde bulabilirsiniz. Kişisel verilerinizi güvenli bir şekilde korumak için çeşitli güvenlik önlemleri almaktayız."]
+    },
+    {
+        "question": ["Yazılım geliştirme hizmetleriniz var mı?", "Özel yazılım talepleri", "Sosyal medya stratejisi danışmanlığı"],
+        "answer": ["Evet, özel yazılım geliştirme hizmetleri sunmaktayız. Özel yazılım talepleriniz için müşteri hizmetlerimizle iletişime geçebilirsiniz. Ayrıca, sosyal medya stratejisi danışmanlığı konusunda da size yardımcı olabiliriz."]
+    },
+    {
+        "question": ["Sosyal medya kampanyalarınız var mı?", "Sosyal medya yönetimi hizmetleriniz", "Dijital pazarlama stratejileriniz"],
+        "answer": ["Evet, sosyal medya kampanyalarımız bulunmaktadır. Ayrıca, sosyal medya yönetimi hizmetleri ve dijital pazarlama stratejilerimizle ilgili detaylı bilgiyi müşteri hizmetlerimizden alabilirsiniz."]
+    },
+    {
+        "question": ["Yazılım eğitimleri düzenliyor musunuz?", "Ürün kullanım eğitimleri", "Sosyal medya pazarlama seminerleri"],
+        "answer": ["Evet, düzenli olarak yazılım eğitimleri ve ürün kullanım eğitimleri düzenlemekteyiz. Ayrıca, sosyal medya pazarlama seminerleri hakkında bilgi almak için müşteri hizmetlerimize başvurabilirsiniz."]
+    },
+    {
+        "question": ["Web sitemizdeki blogu takip etmeli miyim?", "Güncel yazılım trendleri", "Sosyal medya stratejileri"],
+        "answer": ["Evet, web sitemizdeki blogu takip etmek yazılım trendleri ve sosyal medya stratejileri hakkında güncel bilgiler almanıza yardımcı olabilir."]
+    },
+    {
+        "question": ["Yazılım güvenliği konusunda nasıl önlemler alıyorsunuz?", "Ürünlerinizin güvenliği", "Güvenlik güncellemeleri"],
+        "answer": ["Yazılım güvenliği konusunda çeşitli önlemler almaktayız. Ürünlerimizi düzenli olarak güncelleyerek güvenlik açıklarını kapatıyoruz. Güvenlik güncellemelerini düzenli olarak takip etmenizi öneririz."]
+    },
+    {
+        "question": ["Yazılım lisans sözleşmeleriniz neleri içerir?", "Ürün lisanslama politikanız", "Lisanslama detayları"],
+        "answer": ["Yazılım lisans sözleşmelerimizi ve lisanslama politikamızı web sitemizde bulabilirsiniz. Lisanslama detayları hakkında daha fazla bilgi için müşteri hizmetlerimize başvurabilirsiniz."]
+    },
+    {
+        "question": ["Sosyal medya hesaplarınızı nasıl yönetiyorsunuz?", "Güncellemeleri nasıl takip edebilirim?", "Sosyal medya stratejileriniz"],
+        "answer": ["Sosyal medya hesaplarımızı güncel tutarak en son haberleri ve güncellemeleri paylaşıyoruz. Güncellemeleri takip etmek ve sosyal medya stratejilerimiz hakkında daha fazla bilgi almak için sosyal medya hesaplarımızı takip edebilirsiniz."]
+    },
+    {
+        "question": ["Mobil uygulama geliştirme hizmetleriniz var mı?", "Mobil uygulama projeleri", "Mobil yazılım geliştirme"],
+        "answer": ["Evet, mobil uygulama geliştirme hizmetlerimiz bulunmaktadır. Mobil uygulama projeleriniz ve mobil yazılım geliştirme ihtiyaçlarınız için müşteri hizmetlerimizle iletişime geçebilirsiniz."]
+    },
+    {
+        "question": ["Sosyal medya stratejileri danışmanlığı alabilir miyim?", "Sosyal medya hesap yönetimi", "Dijital pazarlama konusunda destek"],
+        "answer": ["Evet, sosyal medya stratejileri danışmanlığı hizmeti sunmaktayız. Ayrıca, sosyal medya hesap yönetimi ve dijital pazarlama konusunda size destek olabiliriz."]
+    },
+    {
+        "question": ["Sosyal medya reklam kampanyalarınız var mı?", "Reklam stratejileriniz", "Hedef kitle analizi"],
+        "answer": ["Evet, sosyal medya reklam kampanyalarımız bulunmaktadır. Reklam stratejilerimiz ve hedef kitle analizi hakkında detaylı bilgi almak için müşteri hizmetlerimize başvurabilirsiniz."]
+    },
+    {
+        "question": ["Yazılım eğitimleri düzenliyor musunuz?", "Programlama dilleri eğitimleri", "Yazılım geliştirme kursları"],
+        "answer": ["Evet, düzenli olarak yazılım eğitimleri, programlama dilleri eğitimleri ve yazılım geliştirme kursları düzenlemekteyiz. Eğitimlerimiz hakkında daha fazla bilgi için web sitemizi ziyaret edebilirsiniz."]
+    },
+    {
+        "question": ["Yazılım güncellemelerini nasıl yapabilirim?", "Ürün güncelleme süreçleri", "Yazılım sürümü kontrolü"],
+        "answer": ["Yazılım güncellemeleri genellikle otomatik olarak sağlanır. Ancak, manuel kontrol ve güncelleme süreçleri hakkında detaylı bilgiyi kullanım kılavuzlarımızda bulabilirsiniz."]
+    },
+    {
+        "question": ["Müşteri memnuniyeti politikanız nedir?", "Müşteri geri bildirimleriniz", "Müşteri deneyimleriniz"],
+        "answer": ["Müşteri memnuniyeti firmamızın en önemli önceliklerinden biridir. Müşteri geri bildirimleriniz bizim için değerlidir ve sürekli olarak müşteri deneyimlerimizi geliştirmeye çalışıyoruz."]
+    },
+    {
+        "question": ["Yazılım güvenliği konusunda nasıl önlemler alıyorsunuz?", "Güvenlik güncellemeleriniz", "Ürün güvenliği politikanız"],
+        "answer": ["Yazılım güvenliği konusunda çeşitli önlemler almaktayız. Güvenlik güncellemelerimizi düzenli olarak yayınlıyor ve ürün güvenliği politikamızı güncelliyoruz."]
+    }
+]
